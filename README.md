@@ -25,7 +25,7 @@ Este repositório contém o trabalho prático de manipulação e higienização 
 
 ## Estrutura do Repositório
 - `pandas_intro_ex2.ipynb`: Notebook com todo o código e lógica desenvolvida.
-- `emendas_transformadas.json`: O resultado final após todo o tratamento.
+- `emendas_transformadas(1).json`: O resultado final após todo o tratamento.
 - `README.md`: Documentação do projeto.
 
 ---
